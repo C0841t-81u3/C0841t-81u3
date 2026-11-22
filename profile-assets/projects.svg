@@ -1,47 +1,60 @@
-<svg width="820" height="310" viewBox="0 0 820 310" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="820" height="310" rx="16" fill="#0D1117"/>
-  <rect x="1" y="1" width="818" height="308" rx="15" stroke="#21262D"/>
-  <text x="28" y="30" font-size="10" letter-spacing="2.5" font-family="'JetBrains Mono', monospace" fill="#58A6FF">// PROJECTS</text>
-  <line x1="120" y1="26" x2="792" y2="26" stroke="#21262D"/>
-  <g font-family="'JetBrains Mono', monospace">
-    <rect x="28" y="54" width="372" height="106" rx="10" fill="rgba(35,134,54,0.07)" stroke="rgba(35,134,54,0.3)"/>
-    <text x="46" y="84" font-size="21" fill="#3FB950">ITAS LMS</text>
-    <text x="46" y="108" font-size="13" font-weight="700" fill="#3FB950">Institution-grade LMS</text>
-    <text x="46" y="130" font-size="11" fill="#8B949E">Institution-grade Learning Management System for ITAS users.</text>
-    <text x="46" y="146" font-size="11" fill="#8B949E">Robust, scalable, built to last.</text>
-    <rect x="46" y="172" width="84" height="20" rx="3" fill="rgba(35,134,54,0.08)" stroke="rgba(35,134,54,0.4)"/>
-    <text x="88" y="185" text-anchor="middle" font-size="10" fill="#3FB950">Spring Boot</text>
-    <rect x="138" y="172" width="48" height="20" rx="3" fill="rgba(31,111,235,0.08)" stroke="rgba(31,111,235,0.4)"/>
-    <text x="162" y="185" text-anchor="middle" font-size="10" fill="#58A6FF">Java</text>
-    <rect x="194" y="172" width="78" height="20" rx="3" fill="rgba(31,111,235,0.08)" stroke="rgba(31,111,235,0.4)"/>
-    <text x="233" y="185" text-anchor="middle" font-size="10" fill="#58A6FF">PostgreSQL</text>
+<svg width="820" height="330" viewBox="0 0 820 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="330" rx="16" fill="#0D1117"/>
+  <rect x="1" y="1" width="818" height="328" rx="15" stroke="#21262D"/>
+  <text x="28" y="32" font-size="10" letter-spacing="2.5" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#58A6FF">// FEATURED PROJECTS</text>
+  <line x1="180" y1="28" x2="792" y2="28" stroke="#21262D"/>
+  
+  <g font-family="'JetBrains Mono', 'Fira Code', monospace">
+    <!-- Card 1: Wraith_Run -->
+    <rect x="28" y="50" width="372" height="126" rx="10" fill="rgba(210,168,255,0.06)" stroke="rgba(210,168,255,0.3)"/>
+    <text x="46" y="78" font-size="18" font-weight="700" fill="#D2A8FF">Wraith_Run</text>
+    <text x="46" y="97" font-size="11" font-weight="600" fill="#A371F7">3D Tactical Action Game • Godot 4 .NET</text>
+    <text x="46" y="116" font-size="10.5" fill="#8B949E">Tactical shooter with dynamic ballistics, surface-aware</text>
+    <text x="46" y="130" font-size="10.5" fill="#8B949E">audio systems, procedural ADS &amp; weapon switching.</text>
+    <rect x="46" y="144" width="66" height="20" rx="3" fill="rgba(210,168,255,0.1)" stroke="rgba(210,168,255,0.4)"/>
+    <text x="79" y="157" text-anchor="middle" font-size="10" fill="#D2A8FF">Godot 4</text>
+    <rect x="118" y="144" width="70" height="20" rx="3" fill="rgba(49,120,198,0.1)" stroke="rgba(49,120,198,0.4)"/>
+    <text x="153" y="157" text-anchor="middle" font-size="10" fill="#58A6FF">C# / .NET</text>
+    <rect x="194" y="144" width="84" height="20" rx="3" fill="rgba(35,134,54,0.1)" stroke="rgba(35,134,54,0.4)"/>
+    <text x="236" y="157" text-anchor="middle" font-size="10" fill="#3FB950">3D Systems</text>
 
-    <rect x="420" y="54" width="372" height="106" rx="10" fill="rgba(110,64,201,0.07)" stroke="rgba(110,64,201,0.3)"/>
-    <text x="438" y="84" font-size="21" fill="#D2A8FF">Knights-Agent</text>
-    <text x="438" y="108" font-size="13" font-weight="700" fill="#D2A8FF">FastAPI AI agent platform</text>
-    <text x="438" y="130" font-size="11" fill="#8B949E">Harness and orchestrate multiple AIs without limitation.</text>
-    <rect x="438" y="172" width="58" height="20" rx="3" fill="rgba(35,134,54,0.08)" stroke="rgba(35,134,54,0.4)"/>
-    <text x="467" y="185" text-anchor="middle" font-size="10" fill="#3FB950">FastAPI</text>
-    <rect x="504" y="172" width="50" height="20" rx="3" fill="rgba(158,106,3,0.08)" stroke="rgba(158,106,3,0.4)"/>
-    <text x="529" y="185" text-anchor="middle" font-size="10" fill="#E3B341">Python</text>
-    <rect x="562" y="172" width="42" height="20" rx="3" fill="rgba(110,64,201,0.08)" stroke="rgba(110,64,201,0.4)"/>
-    <text x="583" y="185" text-anchor="middle" font-size="10" fill="#D2A8FF">LLMs</text>
+    <!-- Card 2: SmartHCM -->
+    <rect x="420" y="50" width="372" height="126" rx="10" fill="rgba(56,139,253,0.06)" stroke="rgba(56,139,253,0.3)"/>
+    <text x="438" y="78" font-size="18" font-weight="700" fill="#58A6FF">SmartHCM</text>
+    <text x="438" y="97" font-size="11" font-weight="600" fill="#388BFD">Human Capital Management Platform</text>
+    <text x="438" y="116" font-size="10.5" fill="#8B949E">Enterprise-ready workforce management with role-based</text>
+    <text x="438" y="130" font-size="10.5" fill="#8B949E">access, strict security CI/CD, and scalable services.</text>
+    <rect x="438" y="144" width="62" height="20" rx="3" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
+    <text x="469" y="157" text-anchor="middle" font-size="10" fill="#E6EDF3">Next.js</text>
+    <rect x="506" y="144" width="84" height="20" rx="3" fill="rgba(49,120,198,0.1)" stroke="rgba(49,120,198,0.4)"/>
+    <text x="548" y="157" text-anchor="middle" font-size="10" fill="#58A6FF">TypeScript</text>
+    <rect x="596" y="144" width="60" height="20" rx="3" fill="rgba(36,150,237,0.1)" stroke="rgba(36,150,237,0.4)"/>
+    <text x="626" y="157" text-anchor="middle" font-size="10" fill="#388BFD">Docker</text>
 
-    <rect x="28" y="182" width="372" height="106" rx="10" fill="rgba(31,111,235,0.07)" stroke="rgba(31,111,235,0.3)"/>
-    <text x="46" y="212" font-size="21" fill="#58A6FF">SpringForge</text>
-    <text x="46" y="236" font-size="13" font-weight="700" fill="#58A6FF">Java + Python + Bash toolkit</text>
-    <text x="46" y="258" font-size="11" fill="#8B949E">Supercharges Spring Boot development from day one.</text>
-    <rect x="46" y="280" width="48" height="20" rx="3" fill="rgba(31,111,235,0.08)" stroke="rgba(31,111,235,0.4)"/>
-    <text x="70" y="293" text-anchor="middle" font-size="10" fill="#58A6FF">Java</text>
-    <rect x="102" y="280" width="50" height="20" rx="3" fill="rgba(158,106,3,0.08)" stroke="rgba(158,106,3,0.4)"/>
-    <text x="127" y="293" text-anchor="middle" font-size="10" fill="#E3B341">Python</text>
-    <rect x="160" y="280" width="42" height="20" rx="3" fill="rgba(110,64,201,0.08)" stroke="rgba(110,64,201,0.4)"/>
-    <text x="181" y="293" text-anchor="middle" font-size="10" fill="#D2A8FF">Bash</text>
+    <!-- Card 3: ITAS LMS -->
+    <rect x="28" y="188" width="372" height="126" rx="10" fill="rgba(35,134,54,0.06)" stroke="rgba(35,134,54,0.3)"/>
+    <text x="46" y="216" font-size="18" font-weight="700" fill="#3FB950">ITAS LMS</text>
+    <text x="46" y="235" font-size="11" font-weight="600" fill="#2EA043">Microservices Learning Management System</text>
+    <text x="46" y="254" font-size="10.5" fill="#8B949E">High-concurrency LMS architected with Spring Cloud</text>
+    <text x="46" y="268" font-size="10.5" fill="#8B949E">Gateway, Auth, Courses, PostgreSQL, &amp; Docker Compose.</text>
+    <rect x="46" y="282" width="88" height="20" rx="3" fill="rgba(35,134,54,0.1)" stroke="rgba(35,134,54,0.4)"/>
+    <text x="90" y="295" text-anchor="middle" font-size="10" fill="#3FB950">Spring Boot</text>
+    <rect x="140" y="282" width="48" height="20" rx="3" fill="rgba(237,139,0,0.1)" stroke="rgba(237,139,0,0.4)"/>
+    <text x="164" y="295" text-anchor="middle" font-size="10" fill="#E3B341">Java</text>
+    <rect x="194" y="282" width="86" height="20" rx="3" fill="rgba(49,120,198,0.1)" stroke="rgba(49,120,198,0.4)"/>
+    <text x="237" y="295" text-anchor="middle" font-size="10" fill="#58A6FF">PostgreSQL</text>
 
-    <rect x="420" y="182" width="372" height="106" rx="10" fill="#0D1117" stroke="#21262D" stroke-dasharray="5 5"/>
-    <text x="438" y="236" font-size="13" font-weight="700" fill="#484F58">more coming...</text>
-    <text x="438" y="258" font-size="11" fill="#8B949E">Crafting the next thing in the dark. Stay tuned.</text>
-    <rect x="438" y="280" width="70" height="20" rx="3" fill="#161B22" stroke="#30363D"/>
-    <text x="473" y="293" text-anchor="middle" font-size="10" fill="#8B949E">in progress</text>
+    <!-- Card 4: Local-Share -->
+    <rect x="420" y="188" width="372" height="126" rx="10" fill="rgba(240,136,62,0.06)" stroke="rgba(240,136,62,0.3)"/>
+    <text x="438" y="216" font-size="18" font-weight="700" fill="#F0883E">Local-Share</text>
+    <text x="438" y="235" font-size="11" font-weight="600" fill="#D29922">High-Speed LAN File Transfer Engine</text>
+    <text x="438" y="254" font-size="10.5" fill="#8B949E">Multi-threaded local network file transfer tool with</text>
+    <text x="438" y="268" font-size="10.5" fill="#8B949E">embedded web server, chunked streaming &amp; low overhead.</text>
+    <rect x="438" y="282" width="46" height="20" rx="3" fill="rgba(240,136,62,0.1)" stroke="rgba(240,136,62,0.4)"/>
+    <text x="461" y="295" text-anchor="middle" font-size="10" fill="#F0883E">C++</text>
+    <rect x="490" y="282" width="94" height="20" rx="3" fill="rgba(49,120,198,0.1)" stroke="rgba(49,120,198,0.4)"/>
+    <text x="537" y="295" text-anchor="middle" font-size="10" fill="#58A6FF">Multi-thread</text>
+    <rect x="590" y="282" width="84" height="20" rx="3" fill="rgba(35,134,54,0.1)" stroke="rgba(35,134,54,0.4)"/>
+    <text x="632" y="295" text-anchor="middle" font-size="10" fill="#3FB950">Networking</text>
   </g>
 </svg>
