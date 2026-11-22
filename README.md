@@ -2,37 +2,6 @@
   <img src="./profile-assets/header.svg" alt="C0841t-8lu3 header" width="100%" />
 </p>
 
-## Who I Am
-- I design and engineer resilient systems — from low-level systems and 3D games to scalable backend microservices and autonomous AI agents.  
-- Passionate about high performance, clean architecture, reverse engineering, and turning complex ideas into functional products.
-
-```python
-class C0841t_8lu3:
-    role        = ["Systems & Backend Dev", "Game Developer", "Security Researcher @ INSA"]
-    focus       = ["building scalable systems", "crafting immersive games", "reverse engineering"]
-
-    languages   = ["C#", "C++", "C", "TypeScript", "Python", "Java", "Go", "Bash", "SQL"]
-    frameworks  = ["Godot .NET", "Spring Boot", "Next.js", "FastAPI", "React", "Django"]
-    systems     = ["Linux", "QNX Neutrino RTOS", "Docker", "Microservices", "CI/CD", "Git"]
-    game_dev    = ["Godot 4", "Game Physics", "Surface-Aware Audio", "3D Systems", "Blender"]
-    security    = ["Reverse Engineering (IDA / Ghidra)", "Network Security", "Strict CI/CD"]
-    databases   = ["PostgreSQL", "Redis", "MySQL", "MongoDB", "SQLite"]
-
-    open_to     = ["collaborations", "game dev & systems projects", "hard technical challenges"]
-```
-
-## Featured Projects
-
-<p align="center">
-  <img src="./profile-assets/projects.svg" alt="Featured Projects" width="100%" />
-</p>
-
-- [**Wraith_Run**](https://github.com/C0841t-8lu3/Wraith_Run) — Fast-paced 3D tactical action game built in Godot 4.7.2 .NET and C#. Features dynamic ballistics, surface-aware procedural audio systems, weapon registry, and ADS optics.
-- [**SmartHCM**](https://github.com/C0841t-8lu3/SmartHCM) — Enterprise Human Capital Management platform built with Next.js, TypeScript, and Docker, backed by least-privilege CI/CD and hardened production security policies.
-- [**ITAS LMS**](https://github.com/C0841t-8lu3/ITAS) — Institution-grade Learning Management System architected with Spring Boot microservices, Spring Cloud Gateway, PostgreSQL, and multi-container Docker Compose.
-- [**Local-Share**](https://github.com/C0841t-8lu3/Local-Share) — High-throughput local network file sharing tool written in C++ with multi-threaded socket transfer and an embedded web server.
-- [**Knights-Agent**](https://github.com/C0841t-8lu3/Knights-Agent) — Autonomous coding assistant and agent orchestration harness built with FastAPI, LangChain/LLMs, and agentic tool pipelines.
-
 ## Stack Fluency
 
 <p align="center">
