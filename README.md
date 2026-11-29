@@ -2,6 +2,10 @@
   <img src="./profile-assets/header.svg" alt="C0841t-8lu3 header" width="100%" />
 </p>
 
+<p align="center">
+  <strong>Systems &amp; Security Engineer | C/C++, Linux, QNX RTOS, Reverse Engineering &amp; AI Agents</strong>
+</p>
+
 ## Stack Fluency
 
 <p align="center">
@@ -10,48 +14,47 @@
 
 ## Tech Universe
 
-**GAME DEV & SYSTEMS**
+**SYSTEMS & LOW-LEVEL**
 
-![Godot Engine](https://img.shields.io/badge/Godot_Engine-478cbf?style=for-the-badge&logo=godotengine&logoColor=ffffff)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=ffffff)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=ffffff)
-![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge&logo=c%2B%2B&logoColor=ffffff)
 ![C](https://img.shields.io/badge/C-a8b9cc?style=for-the-badge&logo=c&logoColor=0d1117)
+![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge&logo=c%2B%2B&logoColor=ffffff)
 ![Linux](https://img.shields.io/badge/Linux-fcc624?style=for-the-badge&logo=linux&logoColor=0d1117)
 ![QNX RTOS](https://img.shields.io/badge/QNX_Neutrino_RTOS-000000?style=for-the-badge&logo=blackberry&logoColor=ffffff)
 ![Bash](https://img.shields.io/badge/Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=ffffff)
-![Blender](https://img.shields.io/badge/Blender-f5792a?style=for-the-badge&logo=blender&logoColor=ffffff)
 
-**BACKEND & MICROSERVICES**
+**SECURITY & REVERSE ENGINEERING**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6db33f?style=for-the-badge&logo=springboot&logoColor=ffffff)
-![Java](https://img.shields.io/badge/Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=ffffff)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=ffffff)
-![Django](https://img.shields.io/badge/Django-092e20?style=for-the-badge&logo=django&logoColor=3fb950)
-![Flask](https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=e6edf3)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=ffffff)
-![Redis](https://img.shields.io/badge/Redis-dc382d?style=for-the-badge&logo=redis&logoColor=ffffff)
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=ffffff)
-![Microservices](https://img.shields.io/badge/Microservices-58a6ff?style=for-the-badge&logo=kubernetes&logoColor=ffffff)
-
-**FRONTEND & FULLSTACK**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=0d1117)
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=e6edf3)
-![React](https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=0d1117)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=0d1117)
-
-**AI, SECURITY & ARCHITECTURE**
-
-![LLMs](https://img.shields.io/badge/LLMs-d2a8ff?style=for-the-badge&logo=openai&logoColor=0d1117)
-![RAG](https://img.shields.io/badge/RAG-d2a8ff?style=for-the-badge&logo=bookstack&logoColor=0d1117)
-![Agent Pipelines](https://img.shields.io/badge/Agent_Pipelines-d2a8ff?style=for-the-badge&logo=apacheairflow&logoColor=0d1117)
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-3fb950?style=for-the-badge&logo=target&logoColor=ffffff)
 ![IDA Pro](https://img.shields.io/badge/IDA_Pro-161b22?style=for-the-badge&logo=hexo&logoColor=58a6ff)
 ![Ghidra](https://img.shields.io/badge/Ghidra-e3b341?style=for-the-badge&logo=dragonframe&logoColor=0d1117)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-58a6ff?style=for-the-badge&logo=dependabot&logoColor=ffffff)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088ff?style=for-the-badge&logo=githubactions&logoColor=ffffff)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-3fb950?style=for-the-badge&logo=hackthebox&logoColor=ffffff)
+![CI/CD Hardening](https://img.shields.io/badge/Strict_CI%2FCD-2088ff?style=for-the-badge&logo=githubactions&logoColor=ffffff)
+
+**AI & AGENT PIPELINES**
+
+![Agent Pipelines](https://img.shields.io/badge/Agent_Pipelines-d2a8ff?style=for-the-badge&logo=apacheairflow&logoColor=0d1117)
+![LLMs](https://img.shields.io/badge/LLMs-d2a8ff?style=for-the-badge&logo=openai&logoColor=0d1117)
+![RAG](https://img.shields.io/badge/RAG-d2a8ff?style=for-the-badge&logo=bookstack&logoColor=0d1117)
+![Python](https://img.shields.io/badge/Python-f7d54a?style=for-the-badge&logo=python&logoColor=0d1117)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=ffffff)
+
+**BACKEND & INFRASTRUCTURE**
+
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=ffffff)
+![Microservices](https://img.shields.io/badge/Microservices-58a6ff?style=for-the-badge&logo=kubernetes&logoColor=ffffff)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6db33f?style=for-the-badge&logo=springboot&logoColor=ffffff)
+![Java](https://img.shields.io/badge/Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=ffffff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=ffffff)
+![Redis](https://img.shields.io/badge/Redis-dc382d?style=for-the-badge&logo=redis&logoColor=ffffff)
+
+**FULLSTACK & PLATFORMS**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=ffffff)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=e6edf3)
+![React](https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=0d1117)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=ffffff)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=ffffff)
+![Blender](https://img.shields.io/badge/Blender-f5792a?style=for-the-badge&logo=blender&logoColor=ffffff)
 
 ## Activity
 
@@ -106,4 +109,4 @@
 
 <p align="center"><code>~/github-profile $ echo "thanks for stopping by"</code></p>
 
-<p align="center">crafted in the dark | building systems &amp; games | @C0841t-8lu3</p>
+<p align="center">crafted in the dark | Systems &amp; Security Engineer | @C0841t-8lu3</p>

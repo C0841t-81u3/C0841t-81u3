@@ -1,27 +1,19 @@
-<svg width="820" height="475" viewBox="0 0 820 475" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="820" height="475" rx="16" fill="#0D1117"/>
-  <rect x="1" y="1" width="818" height="473" rx="15" stroke="#21262D"/>
+<svg width="820" height="460" viewBox="0 0 820 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="460" rx="16" fill="#0D1117"/>
+  <rect x="1" y="1" width="818" height="458" rx="15" stroke="#21262D"/>
   <text x="28" y="30" font-size="10" letter-spacing="2.5" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#58A6FF">// STACK FLUENCY</text>
   <line x1="168" y1="26" x2="792" y2="26" stroke="#21262D"/>
   <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="10">
-    <circle cx="34" cy="52" r="4" fill="#D2A8FF"/><text x="44" y="56" fill="#8B949E">game dev</text>
-    <circle cx="128" cy="52" r="4" fill="#3FB950"/><text x="138" y="56" fill="#8B949E">backend</text>
-    <circle cx="218" cy="52" r="4" fill="#FF7B72"/><text x="228" y="56" fill="#8B949E">systems</text>
-    <circle cx="308" cy="52" r="4" fill="#58A6FF"/><text x="318" y="56" fill="#8B949E">frontend</text>
-    <circle cx="398" cy="52" r="4" fill="#E3B341"/><text x="408" y="56" fill="#8B949E">security &amp; ops</text>
+    <circle cx="34" cy="52" r="4" fill="#FF7B72"/><text x="44" y="56" fill="#8B949E">low-level &amp; systems</text>
+    <circle cx="210" cy="52" r="4" fill="#E3B341"/><text x="220" y="56" fill="#8B949E">security &amp; RE</text>
+    <circle cx="340" cy="52" r="4" fill="#D2A8FF"/><text x="350" y="56" fill="#8B949E">ai agents</text>
+    <circle cx="445" cy="52" r="4" fill="#3FB950"/><text x="455" y="56" fill="#8B949E">backend &amp; infra</text>
+    <circle cx="595" cy="52" r="4" fill="#58A6FF"/><text x="605" y="56" fill="#8B949E">fullstack</text>
   </g>
   <defs>
     <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#B91C1C"/>
       <stop offset="1" stop-color="#FF7B72"/>
-    </linearGradient>
-    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#166534"/>
-      <stop offset="1" stop-color="#3FB950"/>
-    </linearGradient>
-    <linearGradient id="b1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#1F6FEB"/>
-      <stop offset="1" stop-color="#58A6FF"/>
     </linearGradient>
     <linearGradient id="y1" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#9E6A03"/>
@@ -31,50 +23,54 @@
       <stop stop-color="#6E40C9"/>
       <stop offset="1" stop-color="#D2A8FF"/>
     </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#166534"/>
+      <stop offset="1" stop-color="#3FB950"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#1F6FEB"/>
+      <stop offset="1" stop-color="#58A6FF"/>
+    </linearGradient>
   </defs>
   <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11">
-    <!-- C# / .NET -->
-    <text x="28" y="92" fill="#C9D1D9">C# / .NET (Godot 4, Systems)</text><text x="768" y="92" text-anchor="end" fill="#D2A8FF" font-weight="700">90%</text>
-    <rect x="28" y="101" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="102" width="688" height="6" rx="2" fill="url(#p1)"/>
+    <!-- C & C++ -->
+    <text x="28" y="92" fill="#C9D1D9">C &amp; C++ (Low-Level Systems, Sockets, POSIX)</text><text x="768" y="92" text-anchor="end" fill="#FF7B72" font-weight="700">92%</text>
+    <rect x="28" y="101" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="102" width="703" height="6" rx="2" fill="url(#r1)"/>
 
-    <!-- TypeScript & Next.js -->
-    <text x="28" y="126" fill="#C9D1D9">TypeScript / Next.js / React</text><text x="768" y="126" text-anchor="end" fill="#58A6FF" font-weight="700">88%</text>
-    <rect x="28" y="135" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="136" width="672" height="6" rx="2" fill="url(#b1)"/>
+    <!-- Linux Kernel & Bash -->
+    <text x="28" y="126" fill="#C9D1D9">Linux Tooling, IPC &amp; Bash Automation</text><text x="768" y="126" text-anchor="end" fill="#FF7B72" font-weight="700">90%</text>
+    <rect x="28" y="135" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="136" width="688" height="6" rx="2" fill="url(#r1)"/>
 
-    <!-- Python & AI Orchestration -->
-    <text x="28" y="160" fill="#C9D1D9">Python (FastAPI, Agent Pipelines, Django)</text><text x="768" y="160" text-anchor="end" fill="#3FB950" font-weight="700">88%</text>
-    <rect x="28" y="169" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="170" width="672" height="6" rx="2" fill="url(#g1)"/>
-
-    <!-- Spring Boot & Microservices -->
-    <text x="28" y="194" fill="#C9D1D9">Spring Boot / Java (Microservices, Gateway)</text><text x="768" y="194" text-anchor="end" fill="#3FB950" font-weight="700">85%</text>
-    <rect x="28" y="203" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="204" width="650" height="6" rx="2" fill="url(#g1)"/>
-
-    <!-- Linux, POSIX & Bash -->
-    <text x="28" y="228" fill="#C9D1D9">Linux, POSIX &amp; Bash Automation</text><text x="768" y="228" text-anchor="end" fill="#FF7B72" font-weight="700">85%</text>
-    <rect x="28" y="237" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="238" width="650" height="6" rx="2" fill="url(#r1)"/>
-
-    <!-- C++ & C -->
-    <text x="28" y="262" fill="#C9D1D9">C++ / C (Multi-threaded Sockets, Embedded)</text><text x="768" y="262" text-anchor="end" fill="#FF7B72" font-weight="700">82%</text>
-    <rect x="28" y="271" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="272" width="626" height="6" rx="2" fill="url(#r1)"/>
-
-    <!-- Docker & Microservices -->
-    <text x="28" y="296" fill="#C9D1D9">Docker, Compose &amp; CI/CD Pipelines</text><text x="768" y="296" text-anchor="end" fill="#E3B341" font-weight="700">82%</text>
-    <rect x="28" y="305" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="306" width="626" height="6" rx="2" fill="url(#y1)"/>
-
-    <!-- PostgreSQL & Relational DBs -->
-    <text x="28" y="330" fill="#C9D1D9">PostgreSQL, Redis &amp; Database Architecture</text><text x="768" y="330" text-anchor="end" fill="#3FB950" font-weight="700">80%</text>
-    <rect x="28" y="339" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="340" width="611" height="6" rx="2" fill="url(#g1)"/>
-
-    <!-- Godot 4 & 3D Game Systems -->
-    <text x="28" y="364" fill="#C9D1D9">Godot 4, 3D Game Mechanics &amp; Audio Engines</text><text x="768" y="364" text-anchor="end" fill="#D2A8FF" font-weight="700">80%</text>
-    <rect x="28" y="373" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="374" width="611" height="6" rx="2" fill="url(#p1)"/>
-
-    <!-- Security & Reverse Engineering -->
-    <text x="28" y="398" fill="#C9D1D9">Security Analysis &amp; Reverse Engineering (IDA, Ghidra)</text><text x="768" y="398" text-anchor="end" fill="#E3B341" font-weight="700">76%</text>
-    <rect x="28" y="407" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="408" width="580" height="6" rx="2" fill="url(#y1)"/>
+    <!-- Reverse Engineering & Binary Analysis -->
+    <text x="28" y="160" fill="#C9D1D9">Reverse Engineering &amp; Binary Analysis (IDA Pro, Ghidra)</text><text x="768" y="160" text-anchor="end" fill="#E3B341" font-weight="700">88%</text>
+    <rect x="28" y="169" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="170" width="672" height="6" rx="2" fill="url(#y1)"/>
 
     <!-- QNX Neutrino RTOS -->
-    <text x="28" y="432" fill="#C9D1D9">QNX Neutrino RTOS &amp; Low-Level Tooling</text><text x="768" y="432" text-anchor="end" fill="#FF7B72" font-weight="700">72%</text>
-    <rect x="28" y="441" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="442" width="550" height="6" rx="2" fill="url(#r1)"/>
+    <text x="28" y="194" fill="#C9D1D9">QNX Neutrino RTOS &amp; Embedded Systems</text><text x="768" y="194" text-anchor="end" fill="#FF7B72" font-weight="700">85%</text>
+    <rect x="28" y="203" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="204" width="650" height="6" rx="2" fill="url(#r1)"/>
+
+    <!-- AI Agents & Pipelines -->
+    <text x="28" y="228" fill="#C9D1D9">AI Agents &amp; Autonomous Pipelines (Python, LLMs, RAG)</text><text x="768" y="228" text-anchor="end" fill="#D2A8FF" font-weight="700">85%</text>
+    <rect x="28" y="237" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="238" width="650" height="6" rx="2" fill="url(#p1)"/>
+
+    <!-- Security Auditing & Strict CI/CD -->
+    <text x="28" y="262" fill="#C9D1D9">Security Auditing, Vulnerability Research &amp; CI/CD</text><text x="768" y="262" text-anchor="end" fill="#E3B341" font-weight="700">82%</text>
+    <rect x="28" y="271" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="272" width="626" height="6" rx="2" fill="url(#y1)"/>
+
+    <!-- Backend Microservices -->
+    <text x="28" y="296" fill="#C9D1D9">Backend Microservices (Spring Boot, FastAPI)</text><text x="768" y="296" text-anchor="end" fill="#3FB950" font-weight="700">80%</text>
+    <rect x="28" y="305" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="306" width="611" height="6" rx="2" fill="url(#g1)"/>
+
+    <!-- Docker & Systems Infra -->
+    <text x="28" y="330" fill="#C9D1D9">Docker, Compose &amp; Hardened Runtime Environments</text><text x="768" y="330" text-anchor="end" fill="#3FB950" font-weight="700">80%</text>
+    <rect x="28" y="339" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="340" width="611" height="6" rx="2" fill="url(#g1)"/>
+
+    <!-- Database Engineering -->
+    <text x="28" y="364" fill="#C9D1D9">Database Architecture (PostgreSQL, Redis, SQLite)</text><text x="768" y="364" text-anchor="end" fill="#3FB950" font-weight="700">78%</text>
+    <rect x="28" y="373" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="374" width="596" height="6" rx="2" fill="url(#g1)"/>
+
+    <!-- Fullstack Interfaces -->
+    <text x="28" y="398" fill="#C9D1D9">Fullstack Interfaces (TypeScript, Next.js, React)</text><text x="768" y="398" text-anchor="end" fill="#58A6FF" font-weight="700">74%</text>
+    <rect x="28" y="407" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="408" width="565" height="6" rx="2" fill="url(#b1)"/>
   </g>
 </svg>

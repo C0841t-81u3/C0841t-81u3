@@ -21,17 +21,17 @@
   <text x="150" y="54" font-size="11" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#3FB950">~/github-profile $ <tspan fill="#C9D1D9">cat README.md</tspan></text>
   <text x="150" y="92" font-size="30" font-family="'JetBrains Mono', 'Fira Code', monospace" font-weight="700" fill="#E6EDF3"><tspan fill="#58A6FF">@</tspan>C0841t-8lu3</text>
   <rect x="382" y="68" width="3" height="28" fill="#58A6FF"/>
-  <text x="150" y="120" font-size="12" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#8B949E"><tspan fill="#3FB950">▶</tspan> building systems. crafting games. <tspan fill="#3FB950">solving hard problems.</tspan></text>
+  <text x="150" y="120" font-size="11" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#8B949E"><tspan fill="#3FB950">▶</tspan> Systems &amp; Security Engineer <tspan fill="#30363D">|</tspan> <tspan fill="#C9D1D9">C/C++, Linux, QNX RTOS, RE &amp; AI Agents</tspan></text>
   <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="10" font-weight="500">
-    <rect x="150" y="145" width="136" height="24" rx="4" fill="rgba(31,111,235,0.14)" stroke="#1F6FEB"/>
-    <text x="218" y="160" text-anchor="middle" fill="#58A6FF">Systems &amp; Backend</text>
-    <rect x="294" y="145" width="106" height="24" rx="4" fill="rgba(147,76,220,0.14)" stroke="#8957E5"/>
-    <text x="347" y="160" text-anchor="middle" fill="#D2A8FF">Game Dev (.NET)</text>
-    <rect x="408" y="145" width="96" height="24" rx="4" fill="rgba(35,134,54,0.14)" stroke="#238636"/>
-    <text x="456" y="160" text-anchor="middle" fill="#3FB950">Dev @ INSA</text>
-    <rect x="512" y="145" width="108" height="24" rx="4" fill="rgba(210,153,34,0.14)" stroke="#9E6A03"/>
-    <text x="566" y="160" text-anchor="middle" fill="#E3B341">Security &amp; RE</text>
-    <rect x="628" y="145" width="92" height="24" rx="4" fill="rgba(248,81,73,0.14)" stroke="#DA3633"/>
-    <text x="674" y="160" text-anchor="middle" fill="#FF7B72">AI Builder</text>
+    <rect x="150" y="145" width="130" height="24" rx="4" fill="rgba(248,81,73,0.14)" stroke="#DA3633"/>
+    <text x="215" y="160" text-anchor="middle" fill="#FF7B72">Low-Level &amp; C/C++</text>
+    <rect x="288" y="145" width="112" height="24" rx="4" fill="rgba(210,153,34,0.14)" stroke="#9E6A03"/>
+    <text x="344" y="160" text-anchor="middle" fill="#E3B341">Security &amp; RE</text>
+    <rect x="408" y="145" width="124" height="24" rx="4" fill="rgba(31,111,235,0.14)" stroke="#1F6FEB"/>
+    <text x="470" y="160" text-anchor="middle" fill="#58A6FF">QNX RTOS &amp; Linux</text>
+    <rect x="540" y="145" width="126" height="24" rx="4" fill="rgba(35,134,54,0.14)" stroke="#238636"/>
+    <text x="603" y="160" text-anchor="middle" fill="#3FB950">Researcher @ INSA</text>
+    <rect x="674" y="145" width="88" height="24" rx="4" fill="rgba(147,76,220,0.14)" stroke="#8957E5"/>
+    <text x="718" y="160" text-anchor="middle" fill="#D2A8FF">AI Agents</text>
   </g>
 </svg>
