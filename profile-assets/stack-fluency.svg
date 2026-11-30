@@ -1,76 +1,74 @@
-<svg width="820" height="460" viewBox="0 0 820 460" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="820" height="460" rx="16" fill="#0D1117"/>
-  <rect x="1" y="1" width="818" height="458" rx="15" stroke="#21262D"/>
-  <text x="28" y="30" font-size="10" letter-spacing="2.5" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#58A6FF">// STACK FLUENCY</text>
-  <line x1="168" y1="26" x2="792" y2="26" stroke="#21262D"/>
-  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="10">
-    <circle cx="34" cy="52" r="4" fill="#FF7B72"/><text x="44" y="56" fill="#8B949E">low-level &amp; systems</text>
-    <circle cx="210" cy="52" r="4" fill="#E3B341"/><text x="220" y="56" fill="#8B949E">security &amp; RE</text>
-    <circle cx="340" cy="52" r="4" fill="#D2A8FF"/><text x="350" y="56" fill="#8B949E">ai agents</text>
-    <circle cx="445" cy="52" r="4" fill="#3FB950"/><text x="455" y="56" fill="#8B949E">backend &amp; infra</text>
-    <circle cx="595" cy="52" r="4" fill="#58A6FF"/><text x="605" y="56" fill="#8B949E">fullstack</text>
-  </g>
-  <defs>
-    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#B91C1C"/>
-      <stop offset="1" stop-color="#FF7B72"/>
-    </linearGradient>
-    <linearGradient id="y1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#9E6A03"/>
-      <stop offset="1" stop-color="#E3B341"/>
-    </linearGradient>
-    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#6E40C9"/>
-      <stop offset="1" stop-color="#D2A8FF"/>
-    </linearGradient>
-    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#166534"/>
-      <stop offset="1" stop-color="#3FB950"/>
-    </linearGradient>
-    <linearGradient id="b1" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#1F6FEB"/>
-      <stop offset="1" stop-color="#58A6FF"/>
-    </linearGradient>
-  </defs>
-  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11">
-    <!-- C & C++ -->
-    <text x="28" y="92" fill="#C9D1D9">C &amp; C++ (Low-Level Systems, Sockets, POSIX)</text><text x="768" y="92" text-anchor="end" fill="#FF7B72" font-weight="700">92%</text>
-    <rect x="28" y="101" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="102" width="703" height="6" rx="2" fill="url(#r1)"/>
+<svg width="820" height="340" viewBox="0 0 820 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="340" rx="16" fill="#0D1117"/>
+  <rect x="1" y="1" width="818" height="338" rx="15" stroke="#21262D"/>
+  <text x="28" y="32" font-size="10" letter-spacing="2.5" font-family="'JetBrains Mono', 'Fira Code', monospace" fill="#58A6FF">// HARDWARE &amp; LOW-LEVEL SYSTEMS FLUENCY</text>
+  <line x1="390" y1="28" x2="792" y2="28" stroke="#21262D"/>
+  
+  <g font-family="'JetBrains Mono', 'Fira Code', monospace">
+    <!-- Outer guide rings -->
+    <circle cx="185" cy="195" r="108" fill="none" stroke="#21262D" stroke-width="1" stroke-dasharray="2 3"/>
+    <circle cx="185" cy="195" r="56" fill="#161B22" stroke="#30363D" stroke-width="1"/>
 
-    <!-- Linux Kernel & Bash -->
-    <text x="28" y="126" fill="#C9D1D9">Linux Tooling, IPC &amp; Bash Automation</text><text x="768" y="126" text-anchor="end" fill="#FF7B72" font-weight="700">90%</text>
-    <rect x="28" y="135" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="136" width="688" height="6" rx="2" fill="url(#r1)"/>
+    <!-- Donut Arc Segments -->
+    <!-- C & C++ (30%) -->
+    <path d="M 186.75 95.02 A 100 100 0 0 1 280.63 224.24 L 246.20 213.71 A 64 64 0 0 0 186.12 131.01 Z" fill="#58A6FF" />
+    <!-- Rust (22%) -->
+    <path d="M 279.55 227.56 A 100 100 0 0 1 174.20 294.42 L 178.09 258.63 A 64 64 0 0 0 245.51 215.84 Z" fill="#FF7B72" />
+    <!-- Python (18%) -->
+    <path d="M 170.74 293.98 A 100 100 0 0 1 90.45 227.56 L 124.49 215.84 A 64 64 0 0 0 175.87 258.35 Z" fill="#3FB950" />
+    <!-- C# (14%) -->
+    <path d="M 89.37 224.24 A 100 100 0 0 1 99.64 142.90 L 130.37 161.66 A 64 64 0 0 0 123.80 213.71 Z" fill="#D2A8FF" />
+    <!-- Java (10%) -->
+    <path d="M 101.52 139.95 A 100 100 0 0 1 146.57 102.68 L 160.41 135.91 A 64 64 0 0 0 131.57 159.77 Z" fill="#E3B341" />
+    <!-- Assembly & Hardware (6%) -->
+    <path d="M 149.82 101.39 A 100 100 0 0 1 183.25 95.02 L 183.88 131.01 A 64 64 0 0 0 162.48 135.09 Z" fill="#F0883E" />
 
-    <!-- Reverse Engineering & Binary Analysis -->
-    <text x="28" y="160" fill="#C9D1D9">Reverse Engineering &amp; Binary Analysis (IDA Pro, Ghidra)</text><text x="768" y="160" text-anchor="end" fill="#E3B341" font-weight="700">88%</text>
-    <rect x="28" y="169" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="170" width="672" height="6" rx="2" fill="url(#y1)"/>
+    <!-- Center Readout -->
+    <text x="185" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#58A6FF">HARDWARE</text>
+    <text x="185" y="201" text-anchor="middle" font-size="10" font-weight="600" fill="#E6EDF3">&amp; SYSTEMS</text>
+    <text x="185" y="216" text-anchor="middle" font-size="8.5" letter-spacing="1.5" fill="#3FB950">LOW-LEVEL</text>
 
-    <!-- QNX Neutrino RTOS -->
-    <text x="28" y="194" fill="#C9D1D9">QNX Neutrino RTOS &amp; Embedded Systems</text><text x="768" y="194" text-anchor="end" fill="#FF7B72" font-weight="700">85%</text>
-    <rect x="28" y="203" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="204" width="650" height="6" rx="2" fill="url(#r1)"/>
+    <!-- Right Side Telemetry Cards -->
+    <!-- Row 1: C & C++ -->
+    <rect x="330" y="56" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="75" r="5" fill="#58A6FF"/>
+    <text x="362" y="79" font-size="12" font-weight="700" fill="#E6EDF3">C / C++</text>
+    <text x="432" y="79" font-size="10" fill="#8B949E">POSIX, Sockets, QNX RTOS &amp; Kernel Drivers</text>
+    <text x="778" y="79" text-anchor="end" font-size="11" font-weight="700" fill="#58A6FF">30%</text>
 
-    <!-- AI Agents & Pipelines -->
-    <text x="28" y="228" fill="#C9D1D9">AI Agents &amp; Autonomous Pipelines (Python, LLMs, RAG)</text><text x="768" y="228" text-anchor="end" fill="#D2A8FF" font-weight="700">85%</text>
-    <rect x="28" y="237" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="238" width="650" height="6" rx="2" fill="url(#p1)"/>
+    <!-- Row 2: Rust -->
+    <rect x="330" y="100" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="119" r="5" fill="#FF7B72"/>
+    <text x="362" y="123" font-size="12" font-weight="700" fill="#E6EDF3">Rust</text>
+    <text x="432" y="123" font-size="10" fill="#8B949E">Bare-Metal Firmware, Memory Safety &amp; RTOS</text>
+    <text x="778" y="123" text-anchor="end" font-size="11" font-weight="700" fill="#FF7B72">22%</text>
 
-    <!-- Security Auditing & Strict CI/CD -->
-    <text x="28" y="262" fill="#C9D1D9">Security Auditing, Vulnerability Research &amp; CI/CD</text><text x="768" y="262" text-anchor="end" fill="#E3B341" font-weight="700">82%</text>
-    <rect x="28" y="271" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="272" width="626" height="6" rx="2" fill="url(#y1)"/>
+    <!-- Row 3: Python -->
+    <rect x="330" y="144" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="163" r="5" fill="#3FB950"/>
+    <text x="362" y="167" font-size="12" font-weight="700" fill="#E6EDF3">Python</text>
+    <text x="432" y="167" font-size="10" fill="#8B949E">Hardware Scripting, RE Tooling &amp; Agents</text>
+    <text x="778" y="167" text-anchor="end" font-size="11" font-weight="700" fill="#3FB950">18%</text>
 
-    <!-- Backend Microservices -->
-    <text x="28" y="296" fill="#C9D1D9">Backend Microservices (Spring Boot, FastAPI)</text><text x="768" y="296" text-anchor="end" fill="#3FB950" font-weight="700">80%</text>
-    <rect x="28" y="305" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="306" width="611" height="6" rx="2" fill="url(#g1)"/>
+    <!-- Row 4: C# -->
+    <rect x="330" y="188" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="207" r="5" fill="#D2A8FF"/>
+    <text x="362" y="211" font-size="12" font-weight="700" fill="#E6EDF3">C#</text>
+    <text x="432" y="211" font-size="10" fill="#8B949E">Native P/Invoke, Runtimes &amp; Performance Tooling</text>
+    <text x="778" y="211" text-anchor="end" font-size="11" font-weight="700" fill="#D2A8FF">14%</text>
 
-    <!-- Docker & Systems Infra -->
-    <text x="28" y="330" fill="#C9D1D9">Docker, Compose &amp; Hardened Runtime Environments</text><text x="768" y="330" text-anchor="end" fill="#3FB950" font-weight="700">80%</text>
-    <rect x="28" y="339" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="340" width="611" height="6" rx="2" fill="url(#g1)"/>
+    <!-- Row 5: Java -->
+    <rect x="330" y="232" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="251" r="5" fill="#E3B341"/>
+    <text x="362" y="255" font-size="12" font-weight="700" fill="#E6EDF3">Java</text>
+    <text x="432" y="255" font-size="10" fill="#8B949E">High-Throughput Concurrency &amp; Middleware</text>
+    <text x="778" y="255" text-anchor="end" font-size="11" font-weight="700" fill="#E3B341">10%</text>
 
-    <!-- Database Engineering -->
-    <text x="28" y="364" fill="#C9D1D9">Database Architecture (PostgreSQL, Redis, SQLite)</text><text x="768" y="364" text-anchor="end" fill="#3FB950" font-weight="700">78%</text>
-    <rect x="28" y="373" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="374" width="596" height="6" rx="2" fill="url(#g1)"/>
-
-    <!-- Fullstack Interfaces -->
-    <text x="28" y="398" fill="#C9D1D9">Fullstack Interfaces (TypeScript, Next.js, React)</text><text x="768" y="398" text-anchor="end" fill="#58A6FF" font-weight="700">74%</text>
-    <rect x="28" y="407" width="764" height="8" rx="2" fill="#161B22" stroke="#21262D"/><rect x="29" y="408" width="565" height="6" rx="2" fill="url(#b1)"/>
+    <!-- Row 6: Assembly & HW -->
+    <rect x="330" y="276" width="462" height="38" rx="6" fill="#161B22" stroke="#21262D"/>
+    <circle cx="348" cy="295" r="5" fill="#F0883E"/>
+    <text x="362" y="299" font-size="12" font-weight="700" fill="#E6EDF3">ASM / HW</text>
+    <text x="432" y="299" font-size="10" fill="#8B949E">x86_64, ARM, Register Debugging &amp; IDA/Ghidra</text>
+    <text x="778" y="299" text-anchor="end" font-size="11" font-weight="700" fill="#F0883E">6%</text>
   </g>
 </svg>
