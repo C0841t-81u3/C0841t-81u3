@@ -5,13 +5,13 @@
   <line x1="230" y1="26" x2="792" y2="26" stroke="#21262D"/>
   <g font-family="'JetBrains Mono', 'Fira Code', monospace">
     <rect x="28" y="50" width="245" height="72" rx="9" fill="rgba(31,111,235,0.08)" stroke="rgba(31,111,235,0.25)"/>
-    <text x="150" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#58A6FF">504</text>
+    <text x="150" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#58A6FF">1,175+</text>
     <text x="150" y="104" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#8B949E">CONTRIBUTIONS</text>
     <rect x="288" y="50" width="245" height="72" rx="9" fill="rgba(35,134,54,0.08)" stroke="rgba(35,134,54,0.25)"/>
-    <text x="410" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#3FB950">23</text>
+    <text x="410" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#3FB950">25</text>
     <text x="410" y="104" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#8B949E">PUBLIC REPOSITORIES</text>
     <rect x="548" y="50" width="245" height="72" rx="9" fill="rgba(110,64,201,0.08)" stroke="rgba(110,64,201,0.25)"/>
-    <text x="670" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#D2A8FF">34</text>
+    <text x="670" y="84" text-anchor="middle" font-size="26" font-weight="700" fill="#D2A8FF">23</text>
     <text x="670" y="104" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#8B949E">STARS</text>
     <text x="28" y="148" font-size="10" letter-spacing="1.5" fill="#484F58">CONTRIBUTION HEATMAP</text>
   </g>
