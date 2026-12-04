@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="dev"> I'm N0t W0rk!ng</h1>
+<h1 align="center">Hey, I'm N0t W0rk!ng</h1>
 
 <p align="center">
   <strong>@C0841t-81u3 · Hardware &amp; Low-Level Systems Programmer · Security Researcher</strong>
@@ -9,14 +9,23 @@
 </p>
 
 ## ⚡ About Me
+
+<img align="right" src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="165" alt="Developer" />
+
 - ⚙️ **Hardware & Low-Level Systems Programmer** — building deterministic RTOS pipelines on **QNX Neutrino 8.0**, **Rust** simulators &amp; SoA ECS engines, and **C/C++** ABI/IPC architectures.
 - 🛡️ **Security Researcher & Reverse Engineer** — binary analysis and instrumentation with **IDA Pro** &amp; **Ghidra**, embedded/RFID **Java Card** applets, and hardened POSIX systems.
 - 🧠 **Core Stack:** `Rust` · `C` · `C++` · `C#` · `Java` · `Python` · `x86_64 / ARM` *(close to the metal — minimal web footprint)*.
 
-## 📊 GitHub Stats & Activity
+<br clear="right" />
+
+## 📊 GitHub Stats & Most Used Languages
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=C0841t-81u3&theme=github-dark&mode=dark" alt="C0841t-81u3 GitHub Stats" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=C0841t-81u3&theme=github-dark&mode=dark" alt="Most Used Programming Languages" width="100%" />
 </p>
 
 <p align="center">
@@ -45,6 +54,8 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Assembly_x86__64%2FARM-555555?style=for-the-badge&logoColor=ffffff" alt="Assembly x86_64/ARM" />
+  <img src="https://img.shields.io/badge/GLSL_Shaders-5586A4?style=for-the-badge&logo=opengl&logoColor=ffffff" alt="GLSL Shaders" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=ffffff" alt="SQL" />
 </p>
 
 ### Hardware, RTOS & Reverse Engineering
